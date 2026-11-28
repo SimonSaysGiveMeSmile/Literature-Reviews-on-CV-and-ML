@@ -1,0 +1,15 @@
+# Literature-Reviews-on-CV-and-ML
+
+> A collection of written literature reviews of published computer vision (CV) and machine learning (ML) papers, written to learn the theory behind them. The current review (November 2023) covers "Fully Convolutional Networks for Semantic Segmentation" by Jonathan Long, Evan Shelhamer and Trevor Darrell (CVPR 2015, arXiv 1411.4038), explaining semantic segmentation, CNN vs. FCN architecture, the math of convolution, pooling, deconvolution (transposed convolution), skip connections, ReLU and softmax, the paper's key contributions and benchmark results, and follow-up work (SegNet, U-Net, DeepLabv2).
+
+- What it is: paper reviews / study notes (documents, no code)
+- Formats: PDF and Microsoft Word (.docx)
+- Topics: computer vision, deep learning, semantic segmentation, fully convolutional networks, CNNs
+
+## Docs
+- [README](https://github.com/SimonSaysGiveMeSmile/Literature-Reviews-on-CV-and-ML/blob/main/README.md): overview and list of reviews
+- [FCN review (PDF)](https://github.com/SimonSaysGiveMeSmile/Literature-Reviews-on-CV-and-ML/blob/main/Literature%20Review%20of%201411.4038%20-%20Simon%20Tian.pdf): Literature review of "Fully Convolutional Networks for Semantic Segmentation"
+
+## Optional
+- [FCN review (Word)](https://github.com/SimonSaysGiveMeSmile/Literature-Reviews-on-CV-and-ML/blob/main/Literature%20Review%20of%201411.4038%20-%20Simon%20Tian.docx): editable source of the same review
+- [Original paper on arXiv](https://arxiv.org/abs/1411.4038)
